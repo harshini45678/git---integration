@@ -9,3 +9,4 @@ This project demonstrates how to connect a local Git repository to a remote GitH
 - Perform push and pull operations.
 - Configure SSH authentication.
 - Manage remote repository connections.
+- This repository demonstrates Git and GitHub integration using HTTPS and SSH authentication.
